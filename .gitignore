@@ -1,0 +1,21 @@
+# Datasets
+data/
+coco/
+*.zip
+
+# Models
+models/
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
